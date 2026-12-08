@@ -102,6 +102,7 @@ The top row — hands-free hand, trash and the page selector — is shared by bo
 - [Firmware & code](https://woodwerd.github.io/cyd-flow-ctrl/firmware/) — build flags, code map, how to drive another app with it
 - [Bench test](https://woodwerd.github.io/cyd-flow-ctrl/TESTING/) — the checklist every release has to pass
 - [Changelog](https://woodwerd.github.io/cyd-flow-ctrl/changelog/)
+- [Claude Ctrl (beta)](https://woodwerd.github.io/cyd-flow-ctrl/claude-ctrl/) — a second firmware in this repo: the same board as a talk button for Claude
 - [Publishing checklist](https://woodwerd.github.io/cyd-flow-ctrl/PUBLISHING/) — how this reaches the CYD project list and the docs site
 
 ## Case

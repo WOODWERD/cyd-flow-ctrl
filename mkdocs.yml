@@ -51,6 +51,7 @@ nav:
   - Flash it: flash/index.md
   - Firmware & code: firmware.md
   - Bench test: TESTING.md
+  - Claude Ctrl (beta): claude-ctrl.md
   - Changelog: changelog.md
   - Publishing: PUBLISHING.md
   - Notices & license: notices.md
