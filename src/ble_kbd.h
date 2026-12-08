@@ -13,8 +13,6 @@
 #define KEY_T     0x17
 #define KEY_ENTER 0x28
 #define KEY_A     0x04
-#define KEY_D     0x07
-#define KEY_K     0x0E
 #define KEY_O     0x12
 #define KEY_Z     0x1D
 #define KEY_2     0x1F
