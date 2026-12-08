@@ -24,6 +24,8 @@ used by ESP32 BLE keyboard projects and do not claim a registered vendor ID.
 |---|---|---|
 | [Inter](https://github.com/rsms/inter) SemiBold 14/16/20 px | SIL Open Font License 1.1 | `src/assets/LICENSE-Inter-OFL.txt` |
 | [IBM Plex Mono](https://github.com/IBM/plex) Medium 14 px | SIL Open Font License 1.1 | `src/assets/LICENSE-IBMPlex-OFL.txt` |
+| [Inter](https://github.com/rsms/inter) Medium 10/16/26 px (Claude Ctrl) | SIL Open Font License 1.1 | `src/assets/LICENSE-Inter-OFL.txt` |
+| [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) Medium 10/16 px (Claude Ctrl) | SIL Open Font License 1.1 | `src/assets/LICENSE-JetBrainsMono-OFL.txt` |
 
 The `.c` files are bitmap conversions of subsets of these fonts, embedded in the firmware. Under the
 OFL they are Modified Versions: they remain under the OFL, are not sold on their own, and the file
@@ -50,3 +52,7 @@ The **WOODWERD** name and badge logo (`tools/logo/`, `src/assets/logo_woodwerd.c
 splash) are trademarks of WOODWERD LLC and are **not** covered by the MIT licence. You may build and
 use this firmware as published; if you fork it for your own product, replace the logo with your own
 (`tools/make_logo.py` takes any SVG).
+
+## Claude Ctrl
+
+Claude Ctrl (`src/claude_ctrl.cpp`) is an unofficial tool and is not affiliated with, endorsed by or sponsored by Anthropic. Claude is a trademark of Anthropic, PBC. It sends ordinary keyboard keys over Bluetooth; no Anthropic artwork or code is included.
